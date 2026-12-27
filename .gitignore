@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.env*
+!.env.example
+.DS_Store
+# Design mock-ups, kept on this computer only
+mockups/
+# Your private list of words that must never be published (see README)
+.private-words
+# Local tool settings
+.claude/

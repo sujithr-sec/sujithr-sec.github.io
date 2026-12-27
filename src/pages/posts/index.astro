@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import Rows from '../../components/Rows.astro';
+import { TOPICS } from '../../site.config';
+import { getPosts } from '../../lib/content';
+const posts = await getPosts();
+---
+<Base title="Posts" description="All posts, newest first, with a filter for each topic.">
+  <h1 class="sr">Posts</h1>
+  <h2 class="label">Topics</h2>
+  <div class="filter" role="group" aria-label="Filter by topic">
+    {['All', ...Object.keys(TOPICS)].map((t) => <button type="button" data-topic={t} aria-pressed={t === 'All' ? 'true' : 'false'}>{t}</button>)}
+  </div>
+  <h2 class="label">Writing</h2>
+  <Rows posts={posts} id="list" />
+  <p id="empty" role="status" hidden={posts.length > 0}>No posts here yet.</p>
+</Base>
+<script>
+  const items = [...document.querySelectorAll<HTMLElement>('#list > li')];
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('.filter button')];
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    const topic = b.dataset.topic;
+    items.forEach((li) => { li.hidden = topic !== 'All' && li.dataset.topic !== topic; });
+    buttons.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    document.querySelector<HTMLElement>('#empty')!.hidden = items.some((li) => !li.hidden);
+  }));
+</script>

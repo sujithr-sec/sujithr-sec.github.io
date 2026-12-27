@@ -1,0 +1,65 @@
+---
+import '@fontsource-variable/newsreader/wght.css';
+import '@fontsource-variable/inter/wght.css';
+import '@fontsource-variable/jetbrains-mono/wght.css';
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import Links from '../components/Links.astro';
+import { SITE } from '../site.config';
+
+interface Props { title?: string; description?: string; home?: boolean; draft?: boolean }
+const { title, description = SITE.description, home = false, draft = false } = Astro.props;
+const here = Astro.url.pathname;
+const NAV = [['Home', '/'], ['Posts', '/posts/'], ['About', '/about/']];
+const isHere = (href: string) => (href === '/' ? here === '/' : here.startsWith(href.slice(0, -1)));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} | ${SITE.name}` : SITE.title}</title>
+    <meta name="description" content={description} />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    {draft && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={new URL(here, Astro.site)} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content={title ?? SITE.title} />
+    <meta property="og:description" content={description} />
+    <script is:inline>
+      try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}
+    </script>
+  </head>
+  <body class:list={['page', { home }]}>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a href="/">{SITE.name}</a>
+      <nav aria-label="Main">
+        {NAV.map(([label, href]) => <a href={href} aria-current={isHere(href) ? 'page' : undefined}><Icon name={label} />{label}</a>)}
+      </nav>
+      <button id="theme" type="button" aria-label="Switch between light and dark mode"><Icon name="moon" /><Icon name="sun" hidden /><span>Theme</span></button>
+    </header>
+    <main id="main"><slot /></main>
+    {!home && <footer><Links /></footer>}
+    <script>
+      const root = document.documentElement;
+      const button = document.querySelector<HTMLButtonElement>('#theme')!;
+      const system = matchMedia('(prefers-color-scheme: dark)');
+      const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : system.matches);
+      const [moon, sun] = button.querySelectorAll('svg');
+      const label = () => {
+        const dark = isDark();
+        button.querySelector('span')!.textContent = dark ? 'Light' : 'Dark';
+        moon.toggleAttribute('hidden', dark);
+        sun.toggleAttribute('hidden', !dark);
+      };
+      label();
+      system.addEventListener('change', label);
+      button.addEventListener('click', () => {
+        root.dataset.theme = isDark() ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+        label();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+---
+import { fmt, iso, type Post } from '../lib/content';
+interface Props { posts: Post[]; id?: string }
+const { posts, id } = Astro.props;
+---
+<ol class="rows" role="list" id={id}>
+  {posts.map(({ id, data }) => (
+    <li data-topic={data.topic}>
+      <a href={`/posts/${id}/`}>
+        <time datetime={iso(data.date)}>{fmt(data.date)}</time>
+        <span class="text">
+          <span class="t">{data.title}{data.draft && <small> (Draft)</small>}</span>
+          <span class="s">{data.summary}</span>
+        </span>
+      </a>
+    </li>
+  ))}
+</ol>

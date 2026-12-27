@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import Links from '../components/Links.astro';
+import Rows from '../components/Rows.astro';
+import { SITE } from '../site.config';
+import { getPosts } from '../lib/content';
+const posts = (await getPosts()).slice(0, SITE.homePosts);
+---
+<Base home>
+  <h1 class="sr">{SITE.name}</h1>
+  <p class="intro">{SITE.quote} <span>{SITE.quoteBy}</span></p>
+  <Links />
+  <h2 class="label">Posts</h2>
+  {posts.length ? <Rows posts={posts} /> : <p>No posts yet.</p>}
+</Base>
