@@ -1,10 +1,9 @@
 # Builds the site and publishes it to GitHub Pages.
-# It runs only when you press "Run workflow" on the Actions tab.
-# To publish on every push to main later, add under "on:":
-#   push:
-#     branches: [main]
+# It runs on every change to main. You can also press "Run workflow" on the Actions tab.
 name: Deploy site
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
