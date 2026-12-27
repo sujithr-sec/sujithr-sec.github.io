@@ -61,6 +61,10 @@ footer { margin-top: 64px; padding-block: 16px 24px; border-top: 1px solid var(-
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 16px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 8px 16px 8px 0; border-bottom: 1px solid var(--line); }
 
+/* About: sub-headings sit inside their section */
+.about h3 { margin: 22px 0 6px 18px; font-size: 18px; }
+.about h3 + ul { margin-left: 18px; }
+
 /* Topic filter */
 .filter { display: flex; flex-wrap: wrap; gap: 0 22px; font: 14px/1.4 var(--sans); }
 .filter button { min-height: 40px; color: var(--soft); }

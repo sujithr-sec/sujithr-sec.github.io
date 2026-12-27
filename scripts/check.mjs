@@ -34,6 +34,7 @@ for (const file of sources) {
   const text = readFileSync(file, 'utf8'), low = text.toLowerCase();
   if (!file.endsWith('check.mjs')) for (const [name, re] of RULES) for (const m of text.matchAll(re)) problems.push(`Possible ${name}: ${file}, line ${text.slice(0, m.index).split('\n').length}`);
   for (const m of low.matchAll(/[\w.+-]+@[\w-]+\.[a-z]{2,}/g)) if (m[0] !== email && !m[0].endsWith('@example.com')) problems.push(`Email address: ${file}`);
+  if (/content[\\/]/.test(file) && /REPLACE:|\bTITLE\b/.test(text)) problems.push(`Unfinished template text (REPLACE or TITLE): ${file}`);
   if (words.some((w) => low.includes(w))) problems.push(`Private word: ${file}`);
 }
 

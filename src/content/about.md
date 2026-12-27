@@ -11,7 +11,7 @@ Away from security, I'm curious about space, physics and how computers work from
 - Security Engineer, June 2023 - Present
 - Technical Apprentice, Hardware Engineering, July 2022 - December 2022
 
-## Skills
+## Areas of Expertise
 
 Securing access, applications, infrastructure and AI use as part of the cybersecurity team.
 

@@ -7,7 +7,7 @@ Keep the `- ` at the start of each line. Do not name employers, clients or colle
 
 - JOB TITLE, MONTH YEAR - MONTH YEAR
 
-## Skills
+## Areas of Expertise
 
 ### AREA
 

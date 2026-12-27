@@ -1,17 +1,25 @@
 ---
 title: TITLE
-summary: One line, up to 140 characters.
-topic: Physics            # Hacking, Space, Physics, Computing or Books (see src/site.config.ts)
-path: []                  # sub-topic, then series, e.g. [Atoms, Electrons]
-# order: 1                # place in the series
+summary: "REPLACE: one line that says what the post is about (up to 140 characters)"
+topic: Physics
+path: []
 date: DATE
-# updated: DATE           # add when you change the post later
-# ownLab: true            # needed for Hacking: own lab or legal practice platforms only
-draft: true               # change to false when it is ready
+draft: false
 ---
 
-Start with the main point in one or two sentences.
+REPLACE: start with the main point in one or two sentences.
 
-## First heading
+## REPLACE: first heading
 
-Write here.
+REPLACE: explain the idea in plain words.
+
+- REPLACE: a point
+- REPLACE: another point
+
+## REPLACE: second heading
+
+REPLACE: add an example, a table or some code.
+
+## The short version
+
+REPLACE: sum it up in one or two sentences.
