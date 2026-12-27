@@ -18,4 +18,5 @@ export const TOPICS: Record<string, { labOnly?: boolean }> = {
   Space: {},
   Physics: {},
   Computing: {},
+  Books: {},
 };

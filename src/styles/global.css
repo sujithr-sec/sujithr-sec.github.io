@@ -41,7 +41,8 @@ h2 { font-size: 22px; line-height: 1.25; font-weight: 500; letter-spacing: -0.01
 h3 { font-size: 20px; line-height: 1.4; font-weight: 500; margin: 28px 0 6px; }
 p, ul, ol { margin: 0 0 22px; }
 ul, ol { padding-left: 21px; }
-li::marker { font-size: 0.8em; }
+ul > li::marker { font-size: 0.8em; }
+.prose ol { padding-left: 26px; }
 li { margin-bottom: 6px; }
 .label { font: 500 12px/1.5 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft); margin: 44px 0 14px; }
 .intro { font-size: 19.5px; line-height: 1.5; margin: 40px 0 16px; }

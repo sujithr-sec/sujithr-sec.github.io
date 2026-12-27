@@ -9,7 +9,9 @@ Keep the `- ` at the start of each line. Do not name employers, clients or colle
 
 ## Skills
 
-- **AREA:** TOOL, TOOL
+### AREA
+
+- WHAT I DO, AS A GENERAL SKILL
 
 ## Certifications
 
@@ -29,9 +31,11 @@ Keep the `- ` at the start of each line. Do not name employers, clients or colle
 
 ## Problems
 
-- **THE PROBLEM, AS A GENERAL PATTERN.** WHAT FIXED IT, AND THE LESSON.
+Use the next number in the list. Keep it to one or two lines.
 
-## Books
+2. **SHORT NAME:** WHAT WAS WRONG, WHAT I DID, AND WHAT GOT BETTER.
+
+## Books I've Read
 
 - *BOOK TITLE* - AUTHOR
 

@@ -1,7 +1,7 @@
 ---
 title: TITLE
 summary: One line, up to 140 characters.
-topic: Physics            # Hacking, Space, Physics or Computing (see src/site.config.ts)
+topic: Physics            # Hacking, Space, Physics, Computing or Books (see src/site.config.ts)
 path: []                  # sub-topic, then series, e.g. [Atoms, Electrons]
 # order: 1                # place in the series
 date: DATE

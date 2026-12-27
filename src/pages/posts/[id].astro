@@ -25,7 +25,7 @@ const [prev, next] = [series[at - 1], series[at + 1]];
       Last updated {fmt(data.updated ?? data.date)}
     </p>
     {data.draft && <p class="note"><strong>Draft.</strong> This post is unfinished and may change.</p>}
-    {TOPICS[data.topic].labOnly && <p class="note">Everything here was done in my own lab or on legal practice platforms. Only test systems you own or have written permission to test.</p>}
+    {TOPICS[data.topic].labOnly && <p class="note">This post covers only my own lab or legal practice platforms. Only test systems you own or have written permission to test.</p>}
     {toc.length > 1 && (
       <nav class="toc" aria-label="Table of contents">
         <strong>Contents</strong>

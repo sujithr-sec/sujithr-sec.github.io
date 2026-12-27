@@ -2,6 +2,10 @@
 
 Hi, I'm Sujith R, a Security Engineer and ethical hacker. I defend systems, test them, and explain what I learn in plain, technically accurate language.
 
+I studied Electrical and Electronics Engineering and began in hardware, where I learned to work back from a fault to its root cause. I moved into security in 2023, and I still work the same way.
+
+Away from security, I'm curious about space, physics and how computers work from the ground up, and I write about them here. I also enjoy local security meetups such as BSides Chennai and the DEF CON Chennai group. They taught me how much a simple explanation is worth.
+
 ## Experience
 
 - Security Engineer, June 2023 - Present
@@ -9,15 +13,42 @@ Hi, I'm Sujith R, a Security Engineer and ethical hacker. I defend systems, test
 
 ## Skills
 
-These are my personal skills. They do not describe any company's systems.
+Securing access, applications, infrastructure and AI use as part of the cybersecurity team.
 
-- **Privileged access management:** Idira
-- **Endpoint and vulnerability management:** CrowdStrike Spotlight, Endpoint Central
-- **Application security (VAPT, SAST, SCA, SBOM):** SonarCloud, GitHub Dependabot
-- **Web application and edge protection:** AppTrana WAF, Azure Front Door
-- **Attack surface and risk (ASM, BAS, CRQM):** SAFE
-- **AI security:** AI detection and response (AIDR)
-- **Threat review and documentation:** Zero-day mitigation guidance, process documents
+### Privileged Access Management
+
+- Support PAM rollout and administration across cloud, server and database access
+- Help define which privileged cloud roles should be brought under PAM
+- Deploy PAM infrastructure and document standard operating procedures
+
+### Application Security and VAPT
+
+- Perform and coordinate Vulnerability Assessment and Penetration Testing (VAPT) for web applications, and follow up on the implementation of all recommended mitigations
+- Perform SAST and SCA/SBOM analysis, and share remediation guidance with developers
+- Conduct security reviews of new applications and third-party integrations
+
+### Threat Intelligence and Advisories
+
+- Review threat articles on zero-days and newly disclosed vulnerabilities
+- Guide teams on mitigation to help protect the organisation from emerging threats
+
+### Exposure and Risk Management
+
+- Cyber Risk Quantification and Management (CRQM)
+- Attack Surface Management (ASM): track and remediate externally exposed risks
+- Breach and Attack Simulation (BAS) to check how well security controls hold up
+- Support patch management and end-of-life software tracking
+
+### AI Security
+
+- AI Detection and Response (AIDR)
+
+### Governance, Documentation and Awareness
+
+- Prepare process documentation across multiple security domains
+- Evaluate security tools through proofs of concept
+- Contribute to monthly security reporting
+- Create security awareness material for employees
 
 ## Certifications
 
@@ -27,13 +58,10 @@ These are my personal skills. They do not describe any company's systems.
 ## Courses
 
 - Practical Ethical Hacking - TCM Security, 2023
-- Python for Defenders, Part 1 - The Taggart Institute, 2023
 - Certified Ethical Hacker training - infySEC, 2023
-- [Complete Ethical Hacking](https://ude.my/UC-3c5bef23-915a-4a73-a49f-922ba7a73522) - Udemy, 2023
-- [Basic Cyber Security Knowledge and Experience](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-DXM5VASI2Q.png) - TryHackMe, 2022
-- [Introduction to Cybersecurity](https://www.credly.com/badges/495c8b56-8491-4e6d-81c3-bc3cdd3da9e3) - Cisco Networking Academy, 2022
+- [Advent of Cyber 2022](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-DXM5VASI2Q.png) - TryHackMe, 2022
 - [Python](https://www.guvi.in/certificate.html?id=cM169T66157hm5y821) - HCL GUVI, 2022
-- [Introduction to IT and Cybersecurity](https://app.cybrary.it/courses/api/certificate/CC-3ca1cc0d-d766-44fa-98d2-bb907349e7c9/view) - Cybrary, 2022
+- [Complete Ethical Hacking](https://ude.my/UC-3c5bef23-915a-4a73-a49f-922ba7a73522) - Udemy, 2023
 
 ## Awards
 
@@ -46,9 +74,9 @@ These are my personal skills. They do not describe any company's systems.
 
 ## Problems
 
-Short notes on problems I solved, written as general patterns. The first ones are on the way.
+1. **GitHub and Bitbucket inventory:** There was no tracker to monitor repository owners' activities, so I built a live inventory with Google Apps Script. It reduced the manual effort, and my organization now has live information on both version control platforms in one place.
 
-## Books
+## Books I've Read
 
 - *Atomic Habits* - James Clear
 - *Brief Answers to the Big Questions* - Stephen Hawking
